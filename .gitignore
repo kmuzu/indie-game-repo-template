@@ -1,0 +1,46 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/*
+!.vscode/settings.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv
+venv/
+build/
+dist/
+*.spec
+
+# Node/p5.js (if you use node toolchains)
+node_modules/
+
+# Godot
+.export/
+.import/
+godot/.godot/
+*.translation
+*.pot
+
+# GameMaker Studio (cache/temp; keep .yyp and .yy files)
+*.yyz
+*.yymps
+*.temp/
+*.log
+
+# Assets exports / working
+assets/exports/temp/
+assets/**/._*
+*.bak
+*.tmp
+
+# Builds
+builds/*.zip
+builds/*.exe
+builds/*.apk

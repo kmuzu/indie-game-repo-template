@@ -1,0 +1,15 @@
+name: Feature request
+description: Suggest an idea
+title: "[FEAT] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    attributes:
+      label: Proposal
+      placeholder: What do you want to add or change?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Rationale
+      placeholder: Why will this improve the game?
